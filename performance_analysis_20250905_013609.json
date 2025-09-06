@@ -1,0 +1,308 @@
+{
+  "analysis_timestamp": "2025-09-05T01:36:09.080316",
+  "dataset_info": {
+    "source_file": "test_interpolated.csv",
+    "total_frames": 2480,
+    "unique_vehicles": 39,
+    "detection_threshold": 0.5,
+    "recognition_threshold": 0.3
+  },
+  "detection_performance": {
+    "perfect_detection_rate": 48.79032258064516,
+    "detection_attempt_rate": 52.943548387096776,
+    "perfect_detections": 1210,
+    "attempted_detections": 1313,
+    "avg_detection_confidence": 0.6275890766212437,
+    "total_frames": 2480
+  },
+  "recognition_performance": {
+    "perfect_recognition_rate": 15.362903225806452,
+    "recognition_success_rate": 33.83064516129032,
+    "recognition_attempt_rate": 52.943548387096776,
+    "perfect_recognitions": 381,
+    "valid_recognitions": 839,
+    "attempted_recognitions": 1313,
+    "avg_recognition_confidence": 0.39621816350479977,
+    "total_frames": 2480
+  },
+  "combined_performance": {
+    "perfect_combined_rate": 31.693548387096776,
+    "perfect_combined": 786,
+    "total_frames": 2480
+  },
+  "vehicle_performance": {
+    "car_1": {
+      "total_frames": 124,
+      "detection_rate": 76.61290322580645,
+      "recognition_rate": 50.0,
+      "avg_detection_confidence": 0.5923950501062252,
+      "avg_recognition_confidence": 0.3350756857414293
+    },
+    "car_3": {
+      "total_frames": 33,
+      "detection_rate": 66.66666666666666,
+      "recognition_rate": 42.42424242424242,
+      "avg_detection_confidence": 0.6419445438818498,
+      "avg_recognition_confidence": 0.4361330843947327
+    },
+    "car_5": {
+      "total_frames": 72,
+      "detection_rate": 23.61111111111111,
+      "recognition_rate": 4.166666666666666,
+      "avg_detection_confidence": 0.6610629243009231,
+      "avg_recognition_confidence": 0.17525750278501775
+    },
+    "car_6": {
+      "total_frames": 106,
+      "detection_rate": 50.943396226415096,
+      "recognition_rate": 33.9622641509434,
+      "avg_detection_confidence": 0.580719989916635,
+      "avg_recognition_confidence": 0.3391166295540664
+    },
+    "car_8": {
+      "total_frames": 176,
+      "detection_rate": 36.93181818181818,
+      "recognition_rate": 22.15909090909091,
+      "avg_detection_confidence": 0.6125645663808373,
+      "avg_recognition_confidence": 0.340209972604225
+    },
+    "car_16": {
+      "total_frames": 29,
+      "detection_rate": 79.3103448275862,
+      "recognition_rate": 68.96551724137932,
+      "avg_detection_confidence": 0.7032506051270858,
+      "avg_recognition_confidence": 0.48778517792897685
+    },
+    "car_34": {
+      "total_frames": 16,
+      "detection_rate": 50.0,
+      "recognition_rate": 43.75,
+      "avg_detection_confidence": 0.5181474462151527,
+      "avg_recognition_confidence": 0.3710529092854649
+    },
+    "car_58": {
+      "total_frames": 13,
+      "detection_rate": 15.384615384615385,
+      "recognition_rate": 0.0,
+      "avg_detection_confidence": 0.6078215539455414,
+      "avg_recognition_confidence": 0.12306213221214855
+    },
+    "car_299": {
+      "total_frames": 104,
+      "detection_rate": 68.26923076923077,
+      "recognition_rate": 70.1923076923077,
+      "avg_detection_confidence": 0.6058790529215777,
+      "avg_recognition_confidence": 0.5009997720975106
+    },
+    "car_319": {
+      "total_frames": 70,
+      "detection_rate": 87.14285714285714,
+      "recognition_rate": 52.85714285714286,
+      "avg_detection_confidence": 0.6527175730274569,
+      "avg_recognition_confidence": 0.38000992196516
+    },
+    "car_331": {
+      "total_frames": 117,
+      "detection_rate": 23.076923076923077,
+      "recognition_rate": 6.837606837606838,
+      "avg_detection_confidence": 0.5987309299666306,
+      "avg_recognition_confidence": 0.22790823215228745
+    },
+    "car_345": {
+      "total_frames": 137,
+      "detection_rate": 69.34306569343066,
+      "recognition_rate": 62.04379562043796,
+      "avg_detection_confidence": 0.684366144004621,
+      "avg_recognition_confidence": 0.5670330681176502
+    },
+    "car_366": {
+      "total_frames": 212,
+      "detection_rate": 51.886792452830186,
+      "recognition_rate": 36.32075471698113,
+      "avg_detection_confidence": 0.6128822436662225,
+      "avg_recognition_confidence": 0.38606110532594856
+    },
+    "car_380": {
+      "total_frames": 57,
+      "detection_rate": 3.508771929824561,
+      "recognition_rate": 3.508771929824561,
+      "avg_detection_confidence": 0.5577219128608704,
+      "avg_recognition_confidence": 0.33916380490204306
+    },
+    "car_385": {
+      "total_frames": 54,
+      "detection_rate": 0.0,
+      "recognition_rate": 9.25925925925926,
+      "avg_detection_confidence": 0.38125529885292053,
+      "avg_recognition_confidence": 0.340267487872752
+    },
+    "car_470": {
+      "total_frames": 10,
+      "detection_rate": 40.0,
+      "recognition_rate": 50.0,
+      "avg_detection_confidence": 0.5751726686954498,
+      "avg_recognition_confidence": 0.563506867408469
+    },
+    "car_515": {
+      "total_frames": 2,
+      "detection_rate": 100.0,
+      "recognition_rate": 100.0,
+      "avg_detection_confidence": 0.6002154350280762,
+      "avg_recognition_confidence": 0.5290639208147319
+    },
+    "car_527": {
+      "total_frames": 7,
+      "detection_rate": 57.14285714285714,
+      "recognition_rate": 57.14285714285714,
+      "avg_detection_confidence": 0.6630295664072037,
+      "avg_recognition_confidence": 0.7078974519593036
+    },
+    "car_556": {
+      "total_frames": 7,
+      "detection_rate": 57.14285714285714,
+      "recognition_rate": 57.14285714285714,
+      "avg_detection_confidence": 0.6888597309589386,
+      "avg_recognition_confidence": 0.7231224258400263
+    },
+    "car_604": {
+      "total_frames": 115,
+      "detection_rate": 38.26086956521739,
+      "recognition_rate": 33.04347826086956,
+      "avg_detection_confidence": 0.6393545431395372,
+      "avg_recognition_confidence": 0.4882148578800758
+    },
+    "car_614": {
+      "total_frames": 103,
+      "detection_rate": 30.097087378640776,
+      "recognition_rate": 20.388349514563107,
+      "avg_detection_confidence": 0.6737642691981408,
+      "avg_recognition_confidence": 0.40367667792009715
+    },
+    "car_657": {
+      "total_frames": 32,
+      "detection_rate": 50.0,
+      "recognition_rate": 40.625,
+      "avg_detection_confidence": 0.6118209677584031,
+      "avg_recognition_confidence": 0.39575689390320634
+    },
+    "car_784": {
+      "total_frames": 133,
+      "detection_rate": 50.37593984962406,
+      "recognition_rate": 35.338345864661655,
+      "avg_detection_confidence": 0.6691475148711886,
+      "avg_recognition_confidence": 0.40346301162818926
+    },
+    "car_918": {
+      "total_frames": 1,
+      "detection_rate": 0.0,
+      "recognition_rate": 0.0,
+      "avg_detection_confidence": 0.2767236828804016,
+      "avg_recognition_confidence": 0.2228577622945254
+    },
+    "car_982": {
+      "total_frames": 1,
+      "detection_rate": 0.0,
+      "recognition_rate": 100.0,
+      "avg_detection_confidence": 0.28068822622299194,
+      "avg_recognition_confidence": 0.3286443452543517
+    },
+    "car_998": {
+      "total_frames": 4,
+      "detection_rate": 50.0,
+      "recognition_rate": 0.0,
+      "avg_detection_confidence": 0.4838547706604004,
+      "avg_recognition_confidence": 0.05232702427718421
+    },
+    "car_1008": {
+      "total_frames": 77,
+      "detection_rate": 40.25974025974026,
+      "recognition_rate": 9.090909090909092,
+      "avg_detection_confidence": 0.6394251277670264,
+      "avg_recognition_confidence": 0.2120322811729744
+    },
+    "car_1016": {
+      "total_frames": 79,
+      "detection_rate": 65.82278481012658,
+      "recognition_rate": 67.08860759493672,
+      "avg_detection_confidence": 0.6554853417656639,
+      "avg_recognition_confidence": 0.6373393182341706
+    },
+    "car_1106": {
+      "total_frames": 62,
+      "detection_rate": 62.903225806451616,
+      "recognition_rate": 17.741935483870968,
+      "avg_detection_confidence": 0.691950492369823,
+      "avg_recognition_confidence": 0.25826795977316125
+    },
+    "car_1122": {
+      "total_frames": 69,
+      "detection_rate": 56.52173913043478,
+      "recognition_rate": 46.3768115942029,
+      "avg_detection_confidence": 0.6930097998716892,
+      "avg_recognition_confidence": 0.44086692574075814
+    },
+    "car_1255": {
+      "total_frames": 1,
+      "detection_rate": 100.0,
+      "recognition_rate": 0.0,
+      "avg_detection_confidence": 0.6420647501945496,
+      "avg_recognition_confidence": 0.03437338897707927
+    },
+    "car_1263": {
+      "total_frames": 108,
+      "detection_rate": 47.22222222222222,
+      "recognition_rate": 32.407407407407405,
+      "avg_detection_confidence": 0.6635142048964133,
+      "avg_recognition_confidence": 0.38257960925698853
+    },
+    "car_1469": {
+      "total_frames": 166,
+      "detection_rate": 60.8433734939759,
+      "recognition_rate": 41.566265060240966,
+      "avg_detection_confidence": 0.5845049204479935,
+      "avg_recognition_confidence": 0.36481612906619315
+    },
+    "car_1471": {
+      "total_frames": 10,
+      "detection_rate": 20.0,
+      "recognition_rate": 20.0,
+      "avg_detection_confidence": 0.5899394154548645,
+      "avg_recognition_confidence": 0.4122101063381018
+    },
+    "car_1548": {
+      "total_frames": 1,
+      "detection_rate": 100.0,
+      "recognition_rate": 0.0,
+      "avg_detection_confidence": 0.5374702215194702,
+      "avg_recognition_confidence": 0.20947646570824838
+    },
+    "car_1565": {
+      "total_frames": 1,
+      "detection_rate": 0.0,
+      "recognition_rate": 100.0,
+      "avg_detection_confidence": 0.4455485939979553,
+      "avg_recognition_confidence": 0.5977546792630014
+    },
+    "car_1582": {
+      "total_frames": 43,
+      "detection_rate": 37.2093023255814,
+      "recognition_rate": 23.25581395348837,
+      "avg_detection_confidence": 0.6564617864787579,
+      "avg_recognition_confidence": 0.4247524977621139
+    },
+    "car_1655": {
+      "total_frames": 43,
+      "detection_rate": 41.86046511627907,
+      "recognition_rate": 16.27906976744186,
+      "avg_detection_confidence": 0.6968947483433617,
+      "avg_recognition_confidence": 0.2847075294010047
+    },
+    "car_1713": {
+      "total_frames": 85,
+      "detection_rate": 38.82352941176471,
+      "recognition_rate": 10.588235294117647,
+      "avg_detection_confidence": 0.568479652206103,
+      "avg_recognition_confidence": 0.22318305179681863
+    }
+  }
+}

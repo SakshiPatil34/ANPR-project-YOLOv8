@@ -1,0 +1,6 @@
+Performance Summary - 2025-09-04 09:45:30.792693
+==================================================
+Overall Score: 84.0/100
+Detection Rate: 140.10%
+OCR Success Rate: 51.93%
+Tracking Consistency: 100.00%
